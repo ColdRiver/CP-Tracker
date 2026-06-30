@@ -1,0 +1,413 @@
+{
+  "leetcode": {
+    "meta": {
+      "description": "LeetCode categories - Medium + Hard only",
+      "totalProblems": 2800,
+      "note": "URLs generated for filtered problem sets - links to LeetCode's own interface"
+    },
+    "medium": {
+      "lc_med_dp_linear": {
+        "name": "DP - Linear & 1D",
+        "description": "Linear recurrence, house robber variants, climbing stairs family",
+        "tags": ["Dynamic Programming"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Dynamic%20Programming",
+        "subtopics": ["house robber", "climbing stairs", "coin change", "partition equal subset"],
+        "estimatedCount": 40,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_dp_2d": {
+        "name": "DP - 2D & Grid",
+        "description": "Grid DP, matrix chain, longest common subsequence variants",
+        "tags": ["Dynamic Programming"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Dynamic%20Programming",
+        "subtopics": ["grid", "matrix", "lcs", "edit distance"],
+        "estimatedCount": 35,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_greedy": {
+        "name": "Greedy Algorithms",
+        "description": "Activity selection, interval scheduling, huffman coding patterns",
+        "tags": ["Greedy"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Greedy",
+        "subtopics": ["interval", "meeting rooms", "jump game", "candy"],
+        "estimatedCount": 30,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_med_graph_bfs_dfs": {
+        "name": "Graph - BFS/DFS Basics",
+        "description": "Connected components, traversal, island problems, bipartite checking",
+        "tags": ["Graph", "Depth-First Search", "Breadth-First Search"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Graph,Depth-First%20Search,Breadth-First%20Search",
+        "subtopics": ["islands", "connected components", "cycle detection", "bipartite"],
+        "estimatedCount": 45,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_graph_shortest": {
+        "name": "Graph - Shortest Path & Advanced",
+        "description": "Dijkstra, BFS shortest path, topological sort, MST concepts at medium level",
+        "tags": ["Graph", "Shortest Path"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Graph,Shortest%20Path",
+        "subtopics": ["dijkstra", "bfs shortest", "topological sort", "network delay"],
+        "estimatedCount": 25,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_tree": {
+        "name": "Binary Tree & BST",
+        "description": "Tree traversal, BST properties, LCA, path sum, serialization",
+        "tags": ["Tree", "Binary Search Tree"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Tree,Binary%20Search%20Tree",
+        "subtopics": ["traversal", "bst", "lca", "path sum", "serialization"],
+        "estimatedCount": 50,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_string_array": {
+        "name": "String & Array Manipulation",
+        "description": "Two pointers, sliding window, string matching, rotation, partition",
+        "tags": ["String", "Array", "Two Pointers", "Sliding Window"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=String,Array,Two%20Pointers",
+        "subtopics": ["two pointer", "sliding window", "rotation", "partition"],
+        "estimatedCount": 55,
+        "oaRelevance": "HIGH"
+      },
+      "lc_med_hash_set": {
+        "name": "Hash Table & Set Problems",
+        "description": "Frequency counting, grouping, anagram patterns, subset problems",
+        "tags": ["Hash Table"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Hash%20Table",
+        "subtopics": ["frequency", "anagram", "grouping", "majority element"],
+        "estimatedCount": 35,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_med_stack_queue": {
+        "name": "Stack & Queue",
+        "description": "Monotonic stack, stack simulation, queue applications, deque patterns",
+        "tags": ["Stack", "Queue"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Stack,Queue",
+        "subtopics": ["monotonic stack", "next greater", "valid parentheses", "sliding window max"],
+        "estimatedCount": 30,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_med_binary_search": {
+        "name": "Binary Search & Math",
+        "description": "Binary search on answer, sqrt variants, number theory basics",
+        "tags": ["Binary Search", "Math"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Binary%20Search,Math",
+        "subtopics": ["bsearch", "sqrt", "power", "permutation"],
+        "estimatedCount": 35,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_med_backtrack": {
+        "name": "Backtracking & Recursion",
+        "description": "Combinations, permutations, subsets, N-queens patterns, letter combinations",
+        "tags": ["Backtracking"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Backtracking",
+        "subtopics": ["combinations", "permutations", "subsets", "word search"],
+        "estimatedCount": 40,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_med_design": {
+        "name": "Design & Data Structures",
+        "description": "LRU cache, iterator patterns, snake game, trie-based design",
+        "tags": ["Design"],
+        "difficulty": "MEDIUM",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=MEDIUM&tags=Design",
+        "subtopics": ["lru", "iterator", "trie", "linked list"],
+        "estimatedCount": 30,
+        "oaRelevance": "MEDIUM"
+      }
+    },
+    "hard": {
+      "lc_hard_dp": {
+        "name": "DP - Advanced (Hard)",
+        "description": "Matrix DP, digit DP, interval DP, game theory DP, optimization",
+        "tags": ["Dynamic Programming"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Dynamic%20Programming",
+        "subtopics": ["digit dp", "interval dp", "game theory", "optimization"],
+        "estimatedCount": 40,
+        "oaRelevance": "VERY_HIGH"
+      },
+      "lc_hard_graph": {
+        "name": "Graph - Advanced (Hard)",
+        "description": "Strongly connected components, min cut, Eulerian path, flow networks",
+        "tags": ["Graph"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Graph",
+        "subtopics": ["scc", "min cut", "eulerian", "flow", "mst"],
+        "estimatedCount": 35,
+        "oaRelevance": "HIGH"
+      },
+      "lc_hard_tree": {
+        "name": "Tree - Advanced (Hard)",
+        "description": "Heavy-light decomposition, tree DP, binary lifting, link-cut trees",
+        "tags": ["Tree"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Tree",
+        "subtopics": ["tree dp", "binary lifting", "lca hard", "dfs"],
+        "estimatedCount": 25,
+        "oaRelevance": "HIGH"
+      },
+      "lc_hard_string": {
+        "name": "String & Trie (Hard)",
+        "description": "KMP, Z-algorithm, Manacher, suffix array, palindrome variants",
+        "tags": ["String"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=String",
+        "subtopics": ["kmp", "manacher", "trie", "suffix"],
+        "estimatedCount": 30,
+        "oaRelevance": "HIGH"
+      },
+      "lc_hard_greedy_sort": {
+        "name": "Greedy & Sorting (Hard)",
+        "description": "Scheduling with constraints, meeting room variants, reconstructing sequences",
+        "tags": ["Greedy", "Sorting"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Greedy,Sorting",
+        "subtopics": ["scheduling", "reconstruction", "alien dictionary"],
+        "estimatedCount": 20,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_hard_bsearch_math": {
+        "name": "Binary Search & Math (Hard)",
+        "description": "Binary search on answer (hard variants), number theory, combinatorics",
+        "tags": ["Binary Search", "Math"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Binary%20Search,Math",
+        "subtopics": ["bsearch hard", "modular arithmetic", "combinatorics", "number theory"],
+        "estimatedCount": 25,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_hard_design": {
+        "name": "Design & Systems (Hard)",
+        "description": "Complex data structure design, range queries, time series, streaming data",
+        "tags": ["Design"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD&tags=Design",
+        "subtopics": ["range query", "segment tree", "time series", "streaming"],
+        "estimatedCount": 20,
+        "oaRelevance": "MEDIUM"
+      },
+      "lc_hard_other": {
+        "name": "Hard - Mixed Topics",
+        "description": "Problems combining multiple domains, unusual patterns",
+        "tags": ["Backtracking", "Array", "Hash Table"],
+        "difficulty": "HARD",
+        "filterUrl": "https://leetcode.com/problemset/all/?difficulty=HARD",
+        "subtopics": ["mixed", "complex"],
+        "estimatedCount": 30,
+        "oaRelevance": "MEDIUM"
+      }
+    }
+  },
+  "codeforces": {
+    "meta": {
+      "description": "Codeforces categories by rating bracket and problem type",
+      "totalProblems": 1200,
+      "note": "URLs use Codeforces problemset filters - auto-filtered by rating"
+    },
+    "tier1": {
+      "name": "Codeforces 1400-1600 (Intermediate)",
+      "cf_1400_impl": {
+        "name": "Implementation & Simulation",
+        "description": "Straightforward simulation, implementation-heavy, basic logic",
+        "tags": ["implementation"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["simulation", "bruteforce with optimization", "greedy basic"],
+        "estimatedCount": 80,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1400_dp": {
+        "name": "DP - Basic Patterns",
+        "description": "Knapsack, simple DP on arrays, LCS, basic optimization",
+        "tags": ["dp"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["knapsack", "lcs", "simple optimization"],
+        "estimatedCount": 60,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1400_graph": {
+        "name": "Graphs - BFS/DFS",
+        "description": "Connected components, basic graph traversal, bipartite",
+        "tags": ["graph", "dfs", "bfs"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["connected components", "bipartite", "tree"],
+        "estimatedCount": 70,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1400_math": {
+        "name": "Math & Number Theory",
+        "description": "GCD/LCM, modular arithmetic, basic number theory, combinatorics",
+        "tags": ["math", "number theory"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["gcd", "modular", "primes", "combinatorics"],
+        "estimatedCount": 70,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1400_sort_search": {
+        "name": "Sorting & Searching",
+        "description": "Binary search, sorting-based problems, two pointers",
+        "tags": ["binary search", "sorting"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["bsearch", "sorting tricks", "two pointer"],
+        "estimatedCount": 60,
+        "oaRelevance": "MEDIUM"
+      },
+      "cf_1400_greedy": {
+        "name": "Greedy Algorithms",
+        "description": "Greedy proofs, exchange argument, activity selection",
+        "tags": ["greedy"],
+        "ratingRange": [1400, 1600],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1400&maxRating=1600",
+        "subtopics": ["exchange argument", "interval", "priority"],
+        "estimatedCount": 50,
+        "oaRelevance": "MEDIUM"
+      }
+    },
+    "tier2": {
+      "name": "Codeforces 1600-1900 (Advanced)",
+      "cf_1600_dp": {
+        "name": "DP - Advanced Patterns",
+        "description": "Digit DP, DP on trees, advanced optimization, game theory DP",
+        "tags": ["dp"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["digit dp", "tree dp", "game theory", "convex hull optimization"],
+        "estimatedCount": 80,
+        "oaRelevance": "VERY_HIGH"
+      },
+      "cf_1600_graph": {
+        "name": "Graphs - Advanced",
+        "description": "Flow networks, strongly connected components, MST, shortest path advanced",
+        "tags": ["graph"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["flow", "scc", "mst", "dijkstra", "topological"],
+        "estimatedCount": 90,
+        "oaRelevance": "VERY_HIGH"
+      },
+      "cf_1600_combinatorics": {
+        "name": "Combinatorics & Math",
+        "description": "Advanced counting, inclusion-exclusion, CRT, linear algebra mod p",
+        "tags": ["math", "combinatorics"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["counting", "inclusion-exclusion", "crt", "linear algebra"],
+        "estimatedCount": 70,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1600_ds": {
+        "name": "Data Structures",
+        "description": "Segment trees, Fenwick trees, DSU, square root decomposition",
+        "tags": ["data structures"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["segment tree", "fenwick", "dsu", "sqrt decomp"],
+        "estimatedCount": 70,
+        "oaRelevance": "HIGH"
+      },
+      "cf_1600_string": {
+        "name": "String Algorithms",
+        "description": "KMP, Z-algorithm, hashing, Manacher, suffix structures",
+        "tags": ["string"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["kmp", "hashing", "z-algo", "manacher"],
+        "estimatedCount": 50,
+        "oaRelevance": "MEDIUM"
+      },
+      "cf_1600_mixed": {
+        "name": "Multi-Concept Problems",
+        "description": "Problems combining multiple domains, unconventional approaches",
+        "tags": ["mixed"],
+        "ratingRange": [1600, 1900],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1600&maxRating=1900",
+        "subtopics": ["combined", "unconventional"],
+        "estimatedCount": 60,
+        "oaRelevance": "MEDIUM"
+      }
+    },
+    "tier3": {
+      "name": "Codeforces 1900-2100 (Master Level)",
+      "cf_1900_dp": {
+        "name": "DP - Master Patterns",
+        "description": "Complex DP optimizations, broken profile DP, SOS DP, advanced game theory",
+        "tags": ["dp"],
+        "ratingRange": [1900, 2100],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1900&maxRating=2100",
+        "subtopics": ["broken profile", "sos", "advanced game", "matrix exponentiation"],
+        "estimatedCount": 60,
+        "oaRelevance": "VERY_HIGH"
+      },
+      "cf_1900_graph": {
+        "name": "Graphs - Master Level",
+        "description": "Advanced flow, min-cost flow, heavy-light decomposition, centroid decomposition",
+        "tags": ["graph"],
+        "ratingRange": [1900, 2100],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1900&maxRating=2100",
+        "subtopics": ["min-cost flow", "hld", "centroid", "link-cut"],
+        "estimatedCount": 50,
+        "oaRelevance": "VERY_HIGH"
+      },
+      "cf_1900_math": {
+        "name": "Math & Theory",
+        "description": "Polynomial hashing, FFT, advanced number theory, Gaussian elimination",
+        "tags": ["math"],
+        "ratingRange": [1900, 2100],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1900&maxRating=2100",
+        "subtopics": ["fft", "advanced nt", "linear system"],
+        "estimatedCount": 40,
+        "oaRelevance": "MEDIUM"
+      },
+      "cf_1900_optimization": {
+        "name": "Optimization & Advanced DS",
+        "description": "Sqrt decomposition advanced, persistent data structures, Link-Cut trees",
+        "tags": ["data structures"],
+        "ratingRange": [1900, 2100],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1900&maxRating=2100",
+        "subtopics": ["persistent", "link-cut", "sqrt hard"],
+        "estimatedCount": 35,
+        "oaRelevance": "MEDIUM"
+      },
+      "cf_1900_mixed": {
+        "name": "Complex Multi-Concept",
+        "description": "Master-level problems combining multiple advanced techniques",
+        "tags": ["mixed"],
+        "ratingRange": [1900, 2100],
+        "filterUrl": "https://codeforces.com/problemset?order=BY_SOLVED_DESC&minRating=1900&maxRating=2100",
+        "subtopics": ["combined complex"],
+        "estimatedCount": 35,
+        "oaRelevance": "MEDIUM"
+      }
+    }
+  },
+  "rotation": {
+    "algorithm": "least_recently_covered",
+    "description": "Daily shuffle brings least-recently covered category to front, weighted by completion rate",
+    "formulaDescription": "priority = (currentTime - lastAccessedTime) / (1 + completionRate)",
+    "frequency": "daily_at_midnight_ist"
+  },
+  "coverage": {
+    "leetcode_medium": "~450 problems",
+    "leetcode_hard": "~200 problems",
+    "codeforces_tier1": "~390 problems",
+    "codeforces_tier2": "~420 problems",
+    "codeforces_tier3": "~220 problems",
+    "total": "~1680 problems (system ensures all categorized)"
+  }
+}

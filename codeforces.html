@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codeforces Categories - IITD OA Prep</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-brand">🎯 IITD OA Prep</div>
+        <div class="nav-items">
+            <button class="nav-btn" onclick="navigateTo('index.html')">Dashboard</button>
+            <button class="nav-btn" onclick="navigateTo('leetcode.html')">LeetCode</button>
+            <button class="nav-btn active" onclick="navigateTo('codeforces.html')">Codeforces</button>
+            <button class="nav-btn" id="userBtn" onclick="toggleUserMenu()">👤 Account</button>
+        </div>
+    </div>
+
+    <div id="userMenu" class="user-menu hidden">
+        <div class="user-menu-content">
+            <h3>User Account</h3>
+            <div class="account-form">
+                <div class="form-group">
+                    <label>LeetCode Handle:</label>
+                    <input type="text" id="lcHandle" placeholder="your_leetcode_handle">
+                </div>
+                <div class="form-group">
+                    <label>Codeforces Handle:</label>
+                    <input type="text" id="cfHandle" placeholder="your_codeforces_handle">
+                </div>
+                <button class="btn btn-primary" onclick="saveUserData()">Save Handles</button>
+                <button class="btn btn-secondary" onclick="exportData()">Export Progress</button>
+                <button class="btn btn-danger" onclick="clearAllData()">Clear All Data</button>
+            </div>
+            <div id="userInfo" class="user-info"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="page-header">
+            <h1>⚡ Codeforces Problem Categories</h1>
+            <p>Problems organized by rating bracket and topic. Each category links to filtered problemsets on Codeforces.</p>
+        </section>
+
+        <div class="filter-tabs">
+            <button class="tab-btn active" onclick="switchTier('tier1')">🟢 Tier 1: 1400-1600</button>
+            <button class="tab-btn" onclick="switchTier('tier2')">🟡 Tier 2: 1600-1900</button>
+            <button class="tab-btn" onclick="switchTier('tier3')">🔴 Tier 3: 1900-2100</button>
+        </div>
+
+        <div id="tierInfo" class="tier-info">
+            <!-- Shows tier description -->
+        </div>
+
+        <div id="categoryContainer" class="category-grid">
+            <!-- Dynamically populated -->
+        </div>
+    </div>
+
+    <!-- Category Detail Modal -->
+    <div id="categoryModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <div class="modal-stats">
+                <p><strong>Rating Range:</strong> <span id="modalRating">1400-1600</span></p>
+                <p><strong>Estimated Problems:</strong> <span id="modalCount">0</span></p>
+                <p><strong>OA Relevance:</strong> <span id="modalRelevance">HIGH</span></p>
+                <p><strong>Subtopics:</strong> <span id="modalSubtopics"></span></p>
+            </div>
+            <a id="modalLink" href="#" target="_blank" class="btn btn-primary full-width">
+                View Problems on Codeforces →
+            </a>
+            <p class="modal-note">
+                🔗 This link shows all Codeforces problems in the specified rating range and topic.
+                Solved problems will be tracked when you link your Codeforces account.
+            </p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+    <script src="codeforces.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadUserData();
+            switchTier('tier1');
+        });
+    </script>
+</body>
+</html>

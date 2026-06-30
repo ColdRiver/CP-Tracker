@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IITD OA Prep - Problem Tracker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-brand">🎯 IITD OA Prep</div>
+        <div class="nav-items">
+            <button class="nav-btn active" onclick="navigateTo('index.html')">Dashboard</button>
+            <button class="nav-btn" onclick="navigateTo('leetcode.html')">LeetCode</button>
+            <button class="nav-btn" onclick="navigateTo('codeforces.html')">Codeforces</button>
+            <button class="nav-btn" id="userBtn" onclick="toggleUserMenu()">👤 Account</button>
+        </div>
+    </div>
+
+    <div id="userMenu" class="user-menu hidden">
+        <div class="user-menu-content">
+            <h3>User Account</h3>
+            <div class="account-form">
+                <div class="form-group">
+                    <label>LeetCode Handle:</label>
+                    <input type="text" id="lcHandle" placeholder="your_leetcode_handle">
+                </div>
+                <div class="form-group">
+                    <label>Codeforces Handle:</label>
+                    <input type="text" id="cfHandle" placeholder="your_codeforces_handle">
+                </div>
+                <button class="btn btn-primary" onclick="saveUserData()">Save Handles</button>
+                <button class="btn btn-secondary" onclick="exportData()">Export Progress</button>
+                <button class="btn btn-danger" onclick="clearAllData()">Clear All Data</button>
+            </div>
+            <div id="userInfo" class="user-info"></div>
+        </div>
+    </div>
+
+    <div class="container">
+        <section class="hero">
+            <h1>IITD Placement OA Preparation</h1>
+            <p>Smart categorization of LeetCode & Codeforces problems based on actual OA patterns</p>
+        </section>
+
+        <section class="dashboard">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>📊 LeetCode</h3>
+                    <p class="stat-number" id="lcCount">0</p>
+                    <p class="stat-label">Problems Tracked</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="lcProgress" style="width: 0%"></div>
+                    </div>
+                    <p class="stat-small" id="lcPercentage">0% Complete</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>⚡ Codeforces</h3>
+                    <p class="stat-number" id="cfCount">0</p>
+                    <p class="stat-label">Problems Tracked</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="cfProgress" style="width: 0%"></div>
+                    </div>
+                    <p class="stat-small" id="cfPercentage">0% Complete</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>📈 Overall</h3>
+                    <p class="stat-number" id="totalCount">0</p>
+                    <p class="stat-label">Total Progress</p>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="totalProgress" style="width: 0%"></div>
+                    </div>
+                    <p class="stat-small" id="totalPercentage">0% Complete</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>📅 Today's Focus</h2>
+                <div id="todaysFocus" class="focus-grid">
+                    <p class="loading">Loading today's rotation...</p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>🎓 How it Works</h2>
+                <div class="guide">
+                    <div class="guide-item">
+                        <h4>1. Smart Categorization</h4>
+                        <p>Problems grouped by actual OA patterns (DP, Greedy, Graph, etc.) not just platform tags</p>
+                    </div>
+                    <div class="guide-item">
+                        <h4>2. Difficulty Stratification</h4>
+                        <p>LeetCode: Medium & Hard separately | Codeforces: 1400-1600, 1600-1900, 1900-2100</p>
+                    </div>
+                    <div class="guide-item">
+                        <h4>3. Daily Rotation</h4>
+                        <p>Least recently covered categories highlighted daily to ensure balanced practice</p>
+                    </div>
+                    <div class="guide-item">
+                        <h4>4. Progress Tracking</h4>
+                        <p>Link your handles to auto-track solved problems and completion rates</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h2>🚀 Quick Start</h2>
+                <ol>
+                    <li>Click the <strong>Account</strong> button above and enter your LeetCode & Codeforces handles</li>
+                    <li>Visit <strong>LeetCode</strong> or <strong>Codeforces</strong> tabs to see categorized problems</li>
+                    <li>Each category links directly to filtered problem sets on the respective platforms</li>
+                    <li>Problems you've solved will be marked automatically when you save your handles</li>
+                    <li>Check "Today's Focus" to see which categories need attention today</li>
+                </ol>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="utils.js"></script>
+    <script>
+        // Initialize on load
+        document.addEventListener('DOMContentLoaded', function() {
+            loadUserData();
+            updateDashboard();
+            loadTodaysRotation();
+        });
+    </script>
+</body>
+</html>
